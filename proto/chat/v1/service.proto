@@ -17,4 +17,6 @@ service Service {
   rpc GetListParticipants(GetListParticipantsRequest) returns (GetListParticipantsResponse);
 
   rpc GetListConversationsDetail(GetListConversationsDetailRequest) returns (GetListConversationsDetailResponse);
+
+  rpc MarkRead(MarkReadRequest) returns (MarkReadResponse);
 }

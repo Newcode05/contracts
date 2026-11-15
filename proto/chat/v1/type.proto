@@ -263,3 +263,11 @@ message GetListConversationsDetailResponse {
   repeated ConversationDetail conversations = 1;
   optional string             next_cursor   = 2;
 }
+
+message MarkReadRequest {
+  string conversation_id = 1;
+  string participant_id  = 2;
+  string order_key       = 3;
+}
+
+message MarkReadResponse {}
