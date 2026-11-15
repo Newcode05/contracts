@@ -24,7 +24,7 @@ var File_chat_v1_service_proto protoreflect.FileDescriptor
 
 const file_chat_v1_service_proto_rawDesc = "" +
 	"\n" +
-	"\x15chat/v1/service.proto\x12\achat.v1\x1a\x12chat/v1/type.proto2\xdb\x06\n" +
+	"\x15chat/v1/service.proto\x12\achat.v1\x1a\x12chat/v1/type.proto2\x9c\a\n" +
 	"\aService\x12T\n" +
 	"\x0fSendMessageText\x12\x1f.chat.v1.SendMessageTextRequest\x1a .chat.v1.SendMessageTextResponse\x12r\n" +
 	"\x19SendMessageWithAttachment\x12).chat.v1.SendMessageWithAttachmentRequest\x1a*.chat.v1.SendMessageWithAttachmentResponse\x12f\n" +
@@ -33,7 +33,8 @@ const file_chat_v1_service_proto_rawDesc = "" +
 	"\x1bGetGroupConversationMembers\x12+.chat.v1.GetGroupConversationMembersRequest\x1a,.chat.v1.GetGroupConversationMembersResponse\x12f\n" +
 	"\x15GetConversationDetail\x12%.chat.v1.GetConversationDetailRequest\x1a&.chat.v1.GetConversationDetailResponse\x12`\n" +
 	"\x13GetListParticipants\x12#.chat.v1.GetListParticipantsRequest\x1a$.chat.v1.GetListParticipantsResponse\x12u\n" +
-	"\x1aGetListConversationsDetail\x12*.chat.v1.GetListConversationsDetailRequest\x1a+.chat.v1.GetListConversationsDetailResponseB\x1aZ\x18github.com/kaelorin/chatb\x06proto3"
+	"\x1aGetListConversationsDetail\x12*.chat.v1.GetListConversationsDetailRequest\x1a+.chat.v1.GetListConversationsDetailResponse\x12?\n" +
+	"\bMarkRead\x12\x18.chat.v1.MarkReadRequest\x1a\x19.chat.v1.MarkReadResponseB\x1aZ\x18github.com/kaelorin/chatb\x06proto3"
 
 var file_chat_v1_service_proto_goTypes = []any{
 	(*SendMessageTextRequest)(nil),              // 0: chat.v1.SendMessageTextRequest
@@ -44,14 +45,16 @@ var file_chat_v1_service_proto_goTypes = []any{
 	(*GetConversationDetailRequest)(nil),        // 5: chat.v1.GetConversationDetailRequest
 	(*GetListParticipantsRequest)(nil),          // 6: chat.v1.GetListParticipantsRequest
 	(*GetListConversationsDetailRequest)(nil),   // 7: chat.v1.GetListConversationsDetailRequest
-	(*SendMessageTextResponse)(nil),             // 8: chat.v1.SendMessageTextResponse
-	(*SendMessageWithAttachmentResponse)(nil),   // 9: chat.v1.SendMessageWithAttachmentResponse
-	(*GetListLatestMessagesResponse)(nil),       // 10: chat.v1.GetListLatestMessagesResponse
-	(*GetListConversationsResponse)(nil),        // 11: chat.v1.GetListConversationsResponse
-	(*GetGroupConversationMembersResponse)(nil), // 12: chat.v1.GetGroupConversationMembersResponse
-	(*GetConversationDetailResponse)(nil),       // 13: chat.v1.GetConversationDetailResponse
-	(*GetListParticipantsResponse)(nil),         // 14: chat.v1.GetListParticipantsResponse
-	(*GetListConversationsDetailResponse)(nil),  // 15: chat.v1.GetListConversationsDetailResponse
+	(*MarkReadRequest)(nil),                     // 8: chat.v1.MarkReadRequest
+	(*SendMessageTextResponse)(nil),             // 9: chat.v1.SendMessageTextResponse
+	(*SendMessageWithAttachmentResponse)(nil),   // 10: chat.v1.SendMessageWithAttachmentResponse
+	(*GetListLatestMessagesResponse)(nil),       // 11: chat.v1.GetListLatestMessagesResponse
+	(*GetListConversationsResponse)(nil),        // 12: chat.v1.GetListConversationsResponse
+	(*GetGroupConversationMembersResponse)(nil), // 13: chat.v1.GetGroupConversationMembersResponse
+	(*GetConversationDetailResponse)(nil),       // 14: chat.v1.GetConversationDetailResponse
+	(*GetListParticipantsResponse)(nil),         // 15: chat.v1.GetListParticipantsResponse
+	(*GetListConversationsDetailResponse)(nil),  // 16: chat.v1.GetListConversationsDetailResponse
+	(*MarkReadResponse)(nil),                    // 17: chat.v1.MarkReadResponse
 }
 var file_chat_v1_service_proto_depIdxs = []int32{
 	0,  // 0: chat.v1.Service.SendMessageText:input_type -> chat.v1.SendMessageTextRequest
@@ -62,16 +65,18 @@ var file_chat_v1_service_proto_depIdxs = []int32{
 	5,  // 5: chat.v1.Service.GetConversationDetail:input_type -> chat.v1.GetConversationDetailRequest
 	6,  // 6: chat.v1.Service.GetListParticipants:input_type -> chat.v1.GetListParticipantsRequest
 	7,  // 7: chat.v1.Service.GetListConversationsDetail:input_type -> chat.v1.GetListConversationsDetailRequest
-	8,  // 8: chat.v1.Service.SendMessageText:output_type -> chat.v1.SendMessageTextResponse
-	9,  // 9: chat.v1.Service.SendMessageWithAttachment:output_type -> chat.v1.SendMessageWithAttachmentResponse
-	10, // 10: chat.v1.Service.GetListLatestMessages:output_type -> chat.v1.GetListLatestMessagesResponse
-	11, // 11: chat.v1.Service.GetListConversations:output_type -> chat.v1.GetListConversationsResponse
-	12, // 12: chat.v1.Service.GetGroupConversationMembers:output_type -> chat.v1.GetGroupConversationMembersResponse
-	13, // 13: chat.v1.Service.GetConversationDetail:output_type -> chat.v1.GetConversationDetailResponse
-	14, // 14: chat.v1.Service.GetListParticipants:output_type -> chat.v1.GetListParticipantsResponse
-	15, // 15: chat.v1.Service.GetListConversationsDetail:output_type -> chat.v1.GetListConversationsDetailResponse
-	8,  // [8:16] is the sub-list for method output_type
-	0,  // [0:8] is the sub-list for method input_type
+	8,  // 8: chat.v1.Service.MarkRead:input_type -> chat.v1.MarkReadRequest
+	9,  // 9: chat.v1.Service.SendMessageText:output_type -> chat.v1.SendMessageTextResponse
+	10, // 10: chat.v1.Service.SendMessageWithAttachment:output_type -> chat.v1.SendMessageWithAttachmentResponse
+	11, // 11: chat.v1.Service.GetListLatestMessages:output_type -> chat.v1.GetListLatestMessagesResponse
+	12, // 12: chat.v1.Service.GetListConversations:output_type -> chat.v1.GetListConversationsResponse
+	13, // 13: chat.v1.Service.GetGroupConversationMembers:output_type -> chat.v1.GetGroupConversationMembersResponse
+	14, // 14: chat.v1.Service.GetConversationDetail:output_type -> chat.v1.GetConversationDetailResponse
+	15, // 15: chat.v1.Service.GetListParticipants:output_type -> chat.v1.GetListParticipantsResponse
+	16, // 16: chat.v1.Service.GetListConversationsDetail:output_type -> chat.v1.GetListConversationsDetailResponse
+	17, // 17: chat.v1.Service.MarkRead:output_type -> chat.v1.MarkReadResponse
+	9,  // [9:18] is the sub-list for method output_type
+	0,  // [0:9] is the sub-list for method input_type
 	0,  // [0:0] is the sub-list for extension type_name
 	0,  // [0:0] is the sub-list for extension extendee
 	0,  // [0:0] is the sub-list for field type_name
